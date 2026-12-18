@@ -31,38 +31,93 @@
   <symbol id="i-hand" viewBox="0 0 24 24"><path d="M7 12V5.5a1.5 1.5 0 0 1 3 0V11M10 10V4a1.5 1.5 0 0 1 3 0v7M13 10V5a1.5 1.5 0 0 1 3 0v6M16 10V7.5a1.5 1.5 0 0 1 3 0V14a7 7 0 0 1-7 7h-.5A6.5 6.5 0 0 1 6 17.5L4 14a1.6 1.6 0 0 1 2.6-1.8L7 13"/></symbol>
   <symbol id="i-link" viewBox="0 0 24 24"><path d="M9 15l6-6"/><path d="M11 6l1-1a4.2 4.2 0 0 1 6 6l-1 1M13 18l-1 1a4.2 4.2 0 0 1-6-6l1-1"/></symbol>
   <symbol id="i-box" viewBox="0 0 24 24"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
   <symbol id="i-rise" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="2"/><path d="M5 3.5l7 6.5 7-6.5"/><path d="M12 10v5.5M12 15.5L8.5 21M12 15.5l3.5 5.5"/></symbol>
 </svg>
 <div class="brand-stripe" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
 <aside class="notice" aria-label="Notice" data-notice>
   <div class="container"><span data-notice-text>Ballroom is running in three Middelburg schools.</span> <a href="contact.html?reason=ballroom" data-notice-link>Register interest in the competition</a></div>
 </aside>
-<header class="site-nav">
+<header class="site-nav" data-site-nav>
   <nav class="container site-nav__bar" aria-label="Main">
     <a class="site-nav__logo" href="index.html" aria-label="Thandiwe Development Organisation, home">
       <img src="img/thandiwe-logo-480.png" srcset="img/thandiwe-logo-240.png 240w, img/thandiwe-logo-480.png 480w" sizes="168px" width="480" height="99" alt="Thandiwe">
     </a>
     <ul class="site-nav__links">
-      <li><a href="about.html" data-nav="about">About</a></li>
-      <li><a href="programmes.html" data-nav="programmes">Programmes</a></li>
-      <li><a href="impact.html" data-nav="impact">Impact</a></li>
-      <li><a href="stories.html" data-nav="stories">Stories</a></li>
-      <li><a href="get-involved.html" data-nav="get-involved">Get involved</a></li>
-      <li><a href="contact.html" data-nav="contact">Contact</a></li>
+      <li class="nav-c-learn"><a href="about.html" data-nav="about">About</a></li>
+      <li class="nav-c-discover has-menu" data-menu>
+        <a href="programmes.html" data-nav="programmes">Programmes</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mega-programmes"><svg class="icon" aria-hidden="true"><use href="#i-chev"/></svg><span class="visually-hidden">Show the five pathways</span></button>
+        <div class="mega" id="mega-programmes">
+          <div class="container mega__inner">
+            <div class="mega__intro">
+              <p class="mega__title">Five pathways, <em>one community.</em></p>
+              <p>From a first dance step to a first job.</p>
+              <a class="link" href="programmes.html">All programmes</a>
+            </div>
+            <ul class="mega__paths">
+            <li><a class="mega__path mega__path--learn" href="programmes.html#learn"><svg class="icon" aria-hidden="true"><use href="#i-learn"/></svg><b>Learn</b> <span>STEM, matric and tutoring</span></a></li>
+            <li><a class="mega__path mega__path--discover" href="programmes.html#discover"><svg class="icon" aria-hidden="true"><use href="#i-discover"/></svg><b>Discover</b> <span>Ballroom and music</span></a></li>
+            <li><a class="mega__path mega__path--think" href="programmes.html#think"><svg class="icon" aria-hidden="true"><use href="#i-think"/></svg><b>Think</b> <span>Chess club</span></a></li>
+            <li><a class="mega__path mega__path--care" href="programmes.html#care"><svg class="icon" aria-hidden="true"><use href="#i-care"/></svg><b>Care</b> <span>Food, uniforms and health</span></a></li>
+            <li><a class="mega__path mega__path--rise" href="programmes.html#rise"><svg class="icon" aria-hidden="true"><use href="#i-rise"/></svg><b>Rise</b> <span>Youth job readiness</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </li>
+      <li class="nav-c-think"><a href="impact.html" data-nav="impact">Impact</a></li>
+      <li class="nav-c-care"><a href="stories.html" data-nav="stories">Stories</a></li>
+      <li class="nav-c-rise has-menu" data-menu>
+        <a href="get-involved.html" data-nav="get-involved">Get involved</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mega-involved"><svg class="icon" aria-hidden="true"><use href="#i-chev"/></svg><span class="visually-hidden">Show ways to get involved</span></button>
+        <div class="mega" id="mega-involved">
+          <div class="container mega__inner">
+            <div class="mega__intro">
+              <p class="mega__title">Four ways to <em>change a life.</em></p>
+              <p>Each one opens a door for a young person in Middelburg.</p>
+              <a class="link" href="get-involved.html">Get involved</a>
+            </div>
+            <ul class="mega__ways">
+              <li><a href="donate.html"><svg class="icon" aria-hidden="true"><use href="#i-gift"/></svg><b>Donate</b> <span>Fund one programme, or all of them.</span></a></li>
+              <li><a href="get-involved.html#volunteer"><svg class="icon" aria-hidden="true"><use href="#i-hand"/></svg><b>Volunteer</b> <span>Coach, tutor, mentor or cook.</span></a></li>
+              <li><a href="get-involved.html#partner"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg><b>Partner</b> <span>Schools, business, funders and clinics.</span></a></li>
+              <li><a href="get-involved.html#give"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg><b>Give goods</b> <span>Uniforms, food, instruments and books.</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </li>
+      <li class="nav-c-field"><a href="contact.html" data-nav="contact">Contact</a></li>
     </ul>
     <details class="site-nav__menu">
-      <summary>Menu</summary>
-      <ul>
-        <li><a href="index.html" data-nav="home" aria-current="page">Home</a></li>
-        <li><a href="about.html" data-nav="about">About</a></li>
-        <li><a href="programmes.html" data-nav="programmes">Programmes</a></li>
-        <li><a href="impact.html" data-nav="impact">Impact</a></li>
-        <li><a href="stories.html" data-nav="stories">Stories</a></li>
-        <li><a href="get-involved.html" data-nav="get-involved">Get involved</a></li>
-        <li><a href="contact.html" data-nav="contact">Contact</a></li>
-      </ul>
+      <summary><span class="burger" aria-hidden="true"><span></span><span></span><span></span></span><span class="site-nav__menu-label">Menu</span></summary>
+      <div class="menu-panel">
+        <ul class="menu-links">
+          <li class="nav-c-field"><a href="index.html" data-nav="home" aria-current="page">Home</a></li>
+          <li class="nav-c-learn"><a href="about.html" data-nav="about">About</a></li>
+          <li class="nav-c-discover"><a href="programmes.html" data-nav="programmes">Programmes</a></li>
+          <li class="nav-c-think"><a href="impact.html" data-nav="impact">Impact</a></li>
+          <li class="nav-c-care"><a href="stories.html" data-nav="stories">Stories</a></li>
+          <li class="nav-c-rise"><a href="get-involved.html" data-nav="get-involved">Get involved</a></li>
+          <li class="nav-c-field"><a href="contact.html" data-nav="contact">Contact</a></li>
+        </ul>
+        <p class="menu-panel__label">The five pathways</p>
+        <ul class="menu-paths">
+          <li><a class="menu-path menu-path--learn" href="programmes.html#learn"><svg class="icon" aria-hidden="true"><use href="#i-learn"/></svg>Learn</a></li>
+          <li><a class="menu-path menu-path--discover" href="programmes.html#discover"><svg class="icon" aria-hidden="true"><use href="#i-discover"/></svg>Discover</a></li>
+          <li><a class="menu-path menu-path--think" href="programmes.html#think"><svg class="icon" aria-hidden="true"><use href="#i-think"/></svg>Think</a></li>
+          <li><a class="menu-path menu-path--care" href="programmes.html#care"><svg class="icon" aria-hidden="true"><use href="#i-care"/></svg>Care</a></li>
+          <li><a class="menu-path menu-path--rise" href="programmes.html#rise"><svg class="icon" aria-hidden="true"><use href="#i-rise"/></svg>Rise</a></li>
+        </ul>
+        <div class="menu-panel__foot">
+          <a class="btn btn--primary" href="donate.html">Donate</a>
+          <a class="menu-contact" href="mailto:info@thandiwe.org.za"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>info@thandiwe.org.za</a>
+          <a class="menu-contact" href="tel:+27788483003"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>078 848 3003</a>
+        </div>
+      </div>
     </details>
-    <a class="btn btn--primary btn--small site-nav__donate" href="donate.html" data-nav="donate">Donate</a>
+    <a class="btn btn--primary btn--small site-nav__donate" href="donate.html" data-nav="donate"><svg class="icon" aria-hidden="true"><use href="#i-care"/></svg>Donate</a>
   </nav>
 </header>
 <main id="main">

@@ -138,6 +138,51 @@
     });
   });
 
+  /* ----- Desktop dropdowns: Programmes and Get involved ----- */
+  var dropdowns = Array.prototype.slice.call(document.querySelectorAll('[data-menu]'));
+  function closeAll(except) {
+    dropdowns.forEach(function (d) {
+      if (d === except) return;
+      d.classList.remove('is-open');
+      var b = d.querySelector('.nav-toggle');
+      if (b) b.setAttribute('aria-expanded', 'false');
+    });
+  }
+  dropdowns.forEach(function (d) {
+    var btn = d.querySelector('.nav-toggle');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var open = !d.classList.contains('is-open');
+      closeAll(d);
+      d.classList.toggle('is-open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open) { var first = d.querySelector('.mega a'); if (first && btn.matches(':focus-visible')) first.focus(); }
+    });
+    d.addEventListener('focusout', function (e) { if (!d.contains(e.relatedTarget)) { d.classList.remove('is-open'); btn.setAttribute('aria-expanded', 'false'); } });
+    d.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && d.classList.contains('is-open')) { d.classList.remove('is-open'); btn.setAttribute('aria-expanded', 'false'); btn.focus(); }
+    });
+  });
+  document.addEventListener('click', function (e) { if (!e.target.closest('[data-menu]')) closeAll(null); });
+
+  /* ----- Nav gains a shadow once the page scrolls ----- */
+  var siteNav = document.querySelector('[data-site-nav]');
+  if (siteNav) {
+    var setShadow = function () { siteNav.classList.toggle('is-scrolled', window.scrollY > 60); };
+    window.addEventListener('scroll', setShadow, { passive: true });
+    setShadow();
+  }
+
+  /* ----- Phone menu: lock the page behind it while open ----- */
+  var phoneMenu = document.querySelector('.site-nav__menu');
+  if (phoneMenu) {
+    phoneMenu.addEventListener('toggle', function () {
+      if (phoneMenu.open) { var top = document.querySelector('[data-site-nav]').getBoundingClientRect().bottom; phoneMenu.style.setProperty('--menu-top', Math.round(top) + 'px'); }
+      document.documentElement.classList.toggle('menu-open', phoneMenu.open);
+    });
+    window.addEventListener('resize', function () { if (phoneMenu.open && window.innerWidth > 1088) phoneMenu.open = false; });
+  }
+
   /* ----- Close the mobile menu after choosing a link ----- */
   var menu = document.querySelector('.site-nav__menu');
   if (menu) {
