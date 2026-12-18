@@ -1,0 +1,9 @@
+node_modules/
+# Hallmark checker screenshots
+site/.hallmark/
+.hallmark/shots/
+# local Claude settings
+.claude/settings.local.json
+*.log
+.DS_Store
+Thumbs.db

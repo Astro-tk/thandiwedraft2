@@ -1,0 +1,139 @@
+<!--meta
+title: Donate | Thandiwe Development Organisation
+description: Support a Thandiwe programme in Middelburg, Eastern Cape. Choose where your gift goes and the team will send EFT details.
+nav: donate
+-->
+<header class="page-head">
+  <div class="page-head__shapes" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="container page-head__grid">
+    <div class="page-head__title">
+      <p class="kicker k-care">Donate</p>
+      <h1>Fund <em>a pathway.</em></h1>
+    </div>
+    <p class="lead">Choose a programme, or give where it is needed most.</p>
+  </div>
+</header>
+
+<section class="section section--flush-top" aria-labelledby="pledge-title">
+  <div class="container form-layout">
+    <div class="form-layout__intro stack-lg">
+      <h2 id="pledge-title" class="h3-size">Make a pledge</h2>
+      <ol class="journey journey--steps">
+        <li><h3>Choose</h3><p>A programme and an amount.</p></li>
+        <li><h3>Pledge</h3><p>Send the form below.</p></li>
+        <li><h3>Pay by EFT</h3><p>We reply with banking details.</p></li>
+      </ol>
+    </div>
+    <div class="form-layout__form panel">
+      <form class="form" data-pledge action="https://formspree.io/f/mbgglndk" method="POST" data-endpoint="https://formspree.io/f/mbgglndk" data-done-title="Pledge received. Thank you." data-done="The Thandiwe team will contact you with EFT details and next steps." novalidate>
+        <input type="hidden" name="_subject" value="New donation pledge (website)">
+        <input type="hidden" name="form" value="Donation pledge">
+        <div class="gotcha" aria-hidden="true"><label for="d-gotcha">Leave empty</label><input id="d-gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+
+        <fieldset class="fieldset">
+          <legend>Where should your gift go?</legend>
+          <div class="choices">
+            <input type="radio" id="to-need" name="designation" value="Where most needed" checked data-prefill="to" data-prefill-id="to-" required data-error="designation-error"><label for="to-need">Where most needed</label>
+            <input type="radio" id="to-education" name="designation" value="Education" data-error="designation-error"><label for="to-education">Education</label>
+            <input type="radio" id="to-stem" name="designation" value="STEM" data-error="designation-error"><label for="to-stem">STEM</label>
+            <input type="radio" id="to-ballroom" name="designation" value="Ballroom and arts" data-error="designation-error"><label for="to-ballroom">Ballroom and arts</label>
+            <input type="radio" id="to-chess" name="designation" value="Chess" data-error="designation-error"><label for="to-chess">Chess</label>
+            <input type="radio" id="to-music" name="designation" value="Music" data-error="designation-error"><label for="to-music">Music</label>
+            <input type="radio" id="to-youth" name="designation" value="Youth job readiness" data-error="designation-error"><label for="to-youth">Youth job readiness</label>
+            <input type="radio" id="to-kitchen" name="designation" value="Community Kitchen" data-error="designation-error"><label for="to-kitchen">Community Kitchen</label>
+            <input type="radio" id="to-uniforms" name="designation" value="School uniform drive" data-error="designation-error"><label for="to-uniforms">School uniform drive</label>
+            <input type="radio" id="to-health" name="designation" value="HIV and AIDS awareness" data-error="designation-error"><label for="to-health">HIV and AIDS awareness</label>
+          </div>
+          <p class="field__error" id="designation-error"></p>
+        </fieldset>
+
+        <fieldset class="fieldset">
+          <legend>How much? <span class="hint">(optional)</span></legend>
+          <div class="choices amounts">
+            <input type="radio" id="amt-100" name="amount_choice" value="100"><label for="amt-100">R100</label>
+            <input type="radio" id="amt-250" name="amount_choice" value="250"><label for="amt-250">R250</label>
+            <input type="radio" id="amt-500" name="amount_choice" value="500"><label for="amt-500">R500</label>
+            <input type="radio" id="amt-1000" name="amount_choice" value="1000"><label for="amt-1000">R1,000</label>
+            <input type="radio" id="amt-other" name="amount_choice" value="other"><label for="amt-other">Other</label>
+          </div>
+          <div class="field" data-amount-other-wrap>
+            <label for="d-amount-other">Your amount in rand</label>
+            <input id="d-amount-other" name="amount_other" type="number" inputmode="numeric" min="10" step="1" data-label="Your amount" data-amount-other>
+            <p class="field__error" id="d-amount-other-error"></p>
+          </div>
+          <input type="hidden" name="amount_zar" value="">
+        </fieldset>
+
+        <fieldset class="fieldset">
+          <legend>How often?</legend>
+          <div class="choices">
+            <input type="radio" id="freq-once" name="frequency" value="Once-off" checked><label for="freq-once">Once-off</label>
+            <input type="radio" id="freq-monthly" name="frequency" value="Monthly"><label for="freq-monthly">Every month</label>
+          </div>
+        </fieldset>
+
+        <div class="summary" aria-live="polite">
+          <span class="summary__label">Your pledge</span>
+          <span class="summary__text" data-summary>A gift, once, to where it is needed most.</span>
+        </div>
+
+        <div class="form__row">
+          <div class="field">
+            <label for="d-name">Your name</label>
+            <input id="d-name" name="name" type="text" autocomplete="name" required data-label="Your name">
+            <p class="field__error" id="d-name-error"></p>
+          </div>
+          <div class="field">
+            <label for="d-email">Email</label>
+            <input id="d-email" name="email" type="email" autocomplete="email" required data-label="Email">
+            <p class="field__error" id="d-email-error"></p>
+          </div>
+        </div>
+        <div class="field">
+          <label for="d-message">Message <span class="hint">(optional)</span></label>
+          <textarea id="d-message" name="message" data-label="Message"></textarea>
+          <p class="field__error" id="d-message-error"></p>
+        </div>
+        <div class="actions"><button class="btn btn--primary" type="submit">Send my pledge</button></div>
+        <p class="form__status" role="status" aria-live="polite"></p>
+        <p class="small muted">No payment is taken here. Details are used only to arrange your gift (POPIA).</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="section--l" aria-labelledby="faq-title">
+  <div class="container statement">
+    <p class="kicker k-think">Questions</p>
+    <h2 id="faq-title">Questions <em class="em-accent">donors ask.</em></h2>
+    <div class="statement__body faq">
+      <details>
+        <summary>What does a gift make possible?</summary>
+        <div><p>Extra lessons, a warm meal, a school uniform, a place in ballroom, chess or music, or a step toward work.</p></div>
+      </details>
+      <details>
+        <summary>How do I pay?</summary>
+        <div><p>Send a pledge and we reply with EFT details. Card payments are coming.</p></div>
+      </details>
+      <details>
+        <summary>Can my gift go to one programme?</summary>
+        <div><p>Yes. Choose it in the form and your gift is connected to it.</p></div>
+      </details>
+      <details>
+        <summary>Will I get a tax certificate?</summary>
+        <div><p>Our PBO registration is being finalised. Ask us where it stands.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="band band--learn on-dark" aria-labelledby="more-title">
+  <div class="container section-head">
+    <p class="kicker k-discover">Other ways to help</p>
+    <h2 id="more-title">Giving is not <em class="em-gold">only financial.</em></h2>
+    <div class="actions">
+      <a class="btn" href="get-involved.html#volunteer">Volunteer</a>
+      <a class="btn" href="get-involved.html#give">Give goods</a>
+    </div>
+  </div>
+</section>

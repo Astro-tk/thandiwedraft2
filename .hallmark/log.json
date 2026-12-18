@@ -1,0 +1,39 @@
+[
+ {
+  "shape": "custom eight-page nonprofit site",
+  "theme": "brand (custom)",
+  "axes": "light/roman-serif/warm",
+  "hero": "banner: photograph over a two-column type row",
+  "nav": "logo, six links, Donate filled",
+  "footer": "paper-2 band, contact block beside site index",
+  "imagery": "owner photos as stand-ins",
+  "photos": [
+   "children",
+   "ballroom",
+   "youth",
+   "learners-laptop",
+   "music",
+   "chess",
+   "uniforms",
+   "learner-portrait"
+  ],
+  "entry": "pathway strip",
+  "fingerprint": "five logo colours as pathway bands",
+  "sections": [
+   "hero+pathways",
+   "statement",
+   "ballroom band",
+   "schools table",
+   "kitchen figures",
+   "quote",
+   "four ways"
+  ],
+  "signature": "five-colour pathway strip, one door per logo colour",
+  "waived": [
+   "42"
+  ],
+  "prompt": "Thandiwe Development Organisation full site rebuild",
+  "date": "2026-12-18",
+  "mode": "build"
+ }
+]
