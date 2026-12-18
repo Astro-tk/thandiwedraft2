@@ -328,6 +328,10 @@
       });
     }, { passive: true });
   } else if (bar) { bar.remove(); }
+  if (bar) {
+    document.addEventListener('focusin', function (e) { if (e.target.closest('form')) bar.classList.add('is-typing'); });
+    document.addEventListener('focusout', function (e) { if (e.target.closest('form')) bar.classList.remove('is-typing'); });
+  }
 
   /* ----- Notice bar: the uniform drive in December and January, otherwise ballroom ----- */
   var noticeText = document.querySelector('[data-notice-text]');

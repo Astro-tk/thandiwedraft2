@@ -852,3 +852,93 @@ html.menu-open { overflow: hidden; }
 .mega__paths > li, .mega__ways > li { display: flex; }
 .site-nav__links .mega .link { display: inline-block; }
 .menu-panel { max-height: calc(100dvh - var(--menu-top, 140px)); }
+
+/* =========================================================
+   Round 5: mobile polish
+   ========================================================= */
+@media (max-width: 40rem) {
+  /* comfortable tap targets for links that sit in lists and cards */
+  .fit-panel li a, .calendar__act .link, .programme .link, .cols li a, .tile a, .ways .link, .stepper__panel .link,
+  .site-footer li a, .details a, .feature__body .link, .mosaic-section__text .link, .quote footer .link {
+    display: inline-flex; align-items: center; min-height: 44px;
+  }
+  .fit-panel li { padding-block: 0; }
+  .site-footer li a { min-height: 44px; }
+  .site-nav__logo { display: flex; align-items: center; min-height: 44px; }
+  .kicker { font-size: 0.8125rem; }
+
+  /* pathway strip: one compact row per pathway */
+  .pathways a { display: grid; grid-template-columns: 28px minmax(0, 1fr); grid-template-areas: "icon name" "icon desc"; column-gap: var(--space-sm); row-gap: 0; align-items: center; padding: var(--space-sm) var(--space-md); }
+  .pathways__top { display: contents; }
+  .pathways b { grid-area: name; font-size: var(--text-xl); }
+  .pathways .icon { grid-area: icon; width: 26px; height: 26px; }
+  .pathways a > span:not(.pathways__top) { grid-area: desc; text-align: left; max-width: none; }
+
+  /* audience tabs: two by two */
+  .fit-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fit-tabs button { white-space: normal; justify-content: center; text-align: center; min-height: 56px; padding: var(--space-xs) var(--space-sm); line-height: 1.2; flex: none; }
+  .fit-panel { padding: var(--space-lg) var(--space-md); }
+
+  /* meal targets: icon beside the number */
+  .numbers { gap: var(--space-xs); }
+  .numbers > div { display: grid; grid-template-columns: 40px minmax(0, 1fr); grid-template-areas: "icon num" "icon label"; column-gap: var(--space-md); align-items: center; padding: var(--space-md); }
+  .numbers .icon { grid-area: icon; margin: 0; width: 34px; height: 34px; }
+  .numbers dd { grid-area: num; font-size: 2.25rem; }
+  .numbers dt { grid-area: label; margin: 0; }
+
+  /* donate: the three steps sit side by side */
+  .journey--steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-sm); }
+  .journey--steps li { padding-top: var(--space-sm); }
+  .journey--steps h3 { font-size: var(--text-md); }
+  .journey--steps p { font-size: 0.8125rem; line-height: 1.35; }
+
+  /* forms: tighter rhythm */
+  .form { gap: var(--space-md); }
+  .field { gap: 6px; }
+  .field textarea { min-height: 120px; }
+  .panel { padding: var(--space-lg) var(--space-md); }
+  .amounts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+  /* footer: the two link lists side by side */
+  .site-footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-xl); }
+  .site-footer__brand { grid-column: 1 / -1; }
+  .site-footer__nav, .site-footer__support { grid-column: auto; }
+  .site-footer__sign { font-size: 1.75rem; margin-bottom: var(--space-lg); padding-bottom: var(--space-lg); }
+
+  /* tiles and cards: a little less height */
+  .tile { padding: var(--space-md) var(--space-lg); gap: var(--space-xs); }
+  .tile .icon { margin-bottom: 0; }
+  .disc { max-width: 18rem; }
+  .quote__mark { font-size: 5rem; }
+  .hero-full h1 { font-size: clamp(2.4rem, 11vw, 3rem); }
+  .section-head { margin-bottom: var(--space-lg); }
+  .page-head { padding-block: var(--space-xl); }
+  .page-head__title h1 { font-size: clamp(2.25rem, 10vw, 3rem); }
+}
+/* the journey stepper scrolls sideways with snapping */
+@media (max-width: 60rem) {
+  .stepper__list { scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); scroll-padding-inline: var(--gutter); }
+  .stepper__list::-webkit-scrollbar { display: none; }
+  .stepper__list li { scroll-snap-align: start; }
+}
+/* small phones: keep the header inside the screen */
+@media (max-width: 22.5rem) {
+  .site-nav__logo img { width: 112px; }
+  .site-nav__bar { gap: var(--space-xs); }
+  .site-nav__donate { padding: 0 var(--space-sm); gap: 6px; }
+  .site-nav__menu summary { padding: 0 var(--space-xs); min-width: 44px; justify-content: center; }
+  .fit-tabs button { font-size: 0.8125rem; }
+  .amounts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+/* the floating donate bar steps aside while someone types in a form */
+.mobile-donate.is-typing { transform: translateY(calc(100% + var(--space-lg))); }
+@media (max-width: 40rem) { .pathways .pathways__top { display: contents; } }
+@media (max-width: 60rem), (pointer: coarse) {
+  .fit-panel li a, .calendar__act .link, .programme .link, .cols li a, .tile a, .ways .link, .stepper__panel .link,
+  .site-footer li a, .details a, .feature__body .link, .mosaic-section__text .link, .quote footer .link {
+    display: inline-flex; align-items: center; min-height: 44px;
+  }
+  .fit-panel li { padding-block: 0; }
+  .site-nav__logo { display: flex; align-items: center; min-height: 44px; }
+}
+.stack-lg > .journey, .stack-md > .journey { margin-top: var(--space-lg); }
