@@ -5,11 +5,10 @@ nav: home
 -->
 <section class="hero-full" aria-labelledby="hero-title">
   <img src="img/children-1600.jpg" srcset="img/children-960.jpg 960w, img/children-1600.jpg 1600w, img/children-2400.jpg 2400w" sizes="100vw" width="2400" height="1600" alt="Three children smiling together outdoors" fetchpriority="high">
-  <div class="hero-shapes" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
   <div class="container hero-full__content">
     <div class="hero-full__head">
-      <p class="kicker kicker--dot k-discover">Middelburg, Eastern Cape</p>
-      <h1 id="hero-title">There is talent <em>in every community.</em></h1>
+      <p class="kicker">Middelburg, Eastern Cape</p>
+      <h1 id="hero-title">There is talent <em>in every community</em></h1>
     </div>
     <div class="hero-full__side stack-lg">
       <p class="lead">We create opportunities for children and young people in Middelburg, Eastern Cape.</p>
@@ -34,64 +33,64 @@ nav: home
 </div>
 
 <section class="section--l" aria-labelledby="fit-title">
-  <div class="container">
-    <div class="section-head">
+  <div class="container fit-layout" data-tabs>
+    <div class="fit-layout__side">
       <p class="kicker k-learn">Start here</p>
-      <h2 id="fit-title">Find <em class="em-accent">your way in.</em></h2>
-      <p>Tell us who you are and we will show you where to start.</p>
+      <h2 id="fit-title">Find your way in</h2>
+      <p class="fit-layout__lead">Tell us who you are and we will show you where to start.</p>
+        <div class="fit-tabs" role="tablist" aria-orientation="vertical" aria-label="Who are you?" hidden data-tablist>
+          <button type="button" class="fit-tab fit-tab--learn" role="tab" id="fit-t1" aria-controls="fit-p1" aria-selected="true">I’m a learner or parent</button>
+          <button type="button" class="fit-tab fit-tab--rise" role="tab" id="fit-t2" aria-controls="fit-p2" aria-selected="false" tabindex="-1">I’ve finished school</button>
+          <button type="button" class="fit-tab fit-tab--care" role="tab" id="fit-t3" aria-controls="fit-p3" aria-selected="false" tabindex="-1">I want to help</button>
+          <button type="button" class="fit-tab fit-tab--think" role="tab" id="fit-t4" aria-controls="fit-p4" aria-selected="false" tabindex="-1">I lead a business or school</button>
+        </div>
     </div>
-    <div data-tabs>
-      <div class="fit-tabs" role="tablist" aria-label="Who are you?" hidden data-tablist>
-        <button type="button" role="tab" id="fit-t1" aria-controls="fit-p1" aria-selected="true">I’m a learner or parent</button>
-        <button type="button" role="tab" id="fit-t2" aria-controls="fit-p2" aria-selected="false" tabindex="-1">I’ve finished school</button>
-        <button type="button" role="tab" id="fit-t3" aria-controls="fit-p3" aria-selected="false" tabindex="-1">I want to help</button>
-        <button type="button" role="tab" id="fit-t4" aria-controls="fit-p4" aria-selected="false" tabindex="-1">I lead a business or school</button>
-      </div>
-      <section class="fit-panel fit-panel--learn" role="tabpanel" id="fit-p1" aria-labelledby="fit-t1">
-        <h3>Lessons, dance, chess and music <em>at school.</em></h3>
-        <div class="fit-panel__body stack-lg">
-          <ul>
-            <li><a href="programmes.html#learn">STEM support for Grade 11 and 12</a></li>
-            <li><a href="programmes.html#discover">Ballroom at three partner schools</a></li>
-            <li><a href="programmes.html#discover">Weekly music lessons</a></li>
-            <li><a href="programmes.html#think">The Middelburg chess club</a></li>
-          </ul>
-          <a class="btn" href="contact.html?reason=programme">Ask about a programme</a>
-        </div>
-      </section>
-      <section class="fit-panel fit-panel--rise" role="tabpanel" id="fit-p2" aria-labelledby="fit-t2">
-        <h3>From school leaver <em>to workplace ready.</em></h3>
-        <div class="fit-panel__body stack-lg">
-          <ul>
-            <li><a href="programmes.html#rise">CV writing and interview practice</a></li>
-            <li><a href="programmes.html#rise">Digital literacy and career guidance</a></li>
-            <li><a href="programmes.html#learn">The matric rewrite programme</a></li>
-          </ul>
-          <a class="btn" href="contact.html?reason=programme">Join job readiness</a>
-        </div>
-      </section>
-      <section class="fit-panel fit-panel--care" role="tabpanel" id="fit-p3" aria-labelledby="fit-t3">
-        <h3>Give money, <em>time or goods.</em></h3>
-        <div class="fit-panel__body stack-lg">
-          <ul>
-            <li><a href="donate.html">Fund one programme, or all of them</a></li>
-            <li><a href="get-involved.html#volunteer">Coach, tutor or mentor</a></li>
-            <li><a href="get-involved.html#give">Donate uniforms, food or books</a></li>
-          </ul>
-          <div class="actions"><a class="btn" href="donate.html">Donate</a><a class="btn" href="get-involved.html#volunteer">Volunteer</a></div>
-        </div>
-      </section>
-      <section class="fit-panel fit-panel--think" role="tabpanel" id="fit-p4" aria-labelledby="fit-t4">
-        <h3>Build the pathway <em>with us.</em></h3>
-        <div class="fit-panel__body stack-lg">
-          <ul>
-            <li><a href="get-involved.html#partner">CSI investment in programmes</a></li>
-            <li><a href="programmes.html#rise">Internships, training and recruitment</a></li>
-            <li><a href="get-involved.html#partner">Health and school partnerships</a></li>
-          </ul>
-          <a class="btn" href="contact.html?reason=partner">Become a partner</a>
-        </div>
-      </section>
+    <div class="fit-layout__panels">
+        <section class="fit-panel fit-panel--learn" role="tabpanel" id="fit-p1" aria-labelledby="fit-t1">
+          <h3>Lessons, dance, chess and music at school</h3>
+          <div class="fit-panel__body stack-lg">
+            <ul>
+              <li><a href="programmes.html#learn">STEM support for Grade 11 and 12</a></li>
+              <li><a href="programmes.html#discover">Ballroom at three partner schools</a></li>
+              <li><a href="programmes.html#discover">Weekly music lessons</a></li>
+              <li><a href="programmes.html#think">The Middelburg chess club</a></li>
+            </ul>
+            <a class="btn" href="contact.html?reason=programme">Ask about a programme</a>
+          </div>
+        </section>
+        <section class="fit-panel fit-panel--rise" role="tabpanel" id="fit-p2" aria-labelledby="fit-t2">
+          <h3>From school leaver to workplace ready</h3>
+          <div class="fit-panel__body stack-lg">
+            <ul>
+              <li><a href="programmes.html#rise">CV writing and interview practice</a></li>
+              <li><a href="programmes.html#rise">Digital literacy and career guidance</a></li>
+              <li><a href="programmes.html#learn">The matric rewrite programme</a></li>
+            </ul>
+            <a class="btn" href="contact.html?reason=programme">Join job readiness</a>
+          </div>
+        </section>
+        <section class="fit-panel fit-panel--care" role="tabpanel" id="fit-p3" aria-labelledby="fit-t3">
+          <h3>Give money, time or goods</h3>
+          <div class="fit-panel__body stack-lg">
+            <ul>
+              <li><a href="donate.html">Fund one programme, or all of them</a></li>
+              <li><a href="get-involved.html#volunteer">Coach, tutor or mentor</a></li>
+              <li><a href="get-involved.html#give">Donate uniforms, food or books</a></li>
+            </ul>
+            <div class="actions"><a class="btn" href="donate.html">Donate</a><a class="btn" href="get-involved.html#volunteer">Volunteer</a></div>
+          </div>
+        </section>
+        <section class="fit-panel fit-panel--think" role="tabpanel" id="fit-p4" aria-labelledby="fit-t4">
+          <h3>Build the pathway with us</h3>
+          <div class="fit-panel__body stack-lg">
+            <ul>
+              <li><a href="get-involved.html#partner">CSI investment in programmes</a></li>
+              <li><a href="programmes.html#rise">Internships, training and recruitment</a></li>
+              <li><a href="get-involved.html#partner">Health and school partnerships</a></li>
+            </ul>
+            <a class="btn" href="contact.html?reason=partner">Become a partner</a>
+          </div>
+        </section>
     </div>
   </div>
 </section>
@@ -100,7 +99,7 @@ nav: home
   <div class="container mosaic-section">
     <div class="mosaic-section__text stack-lg">
       <p class="kicker k-care">Why we exist</p>
-      <h2 id="why-title">Talent is everywhere. <em class="em-accent">Opportunity is not.</em></h2>
+      <h2 id="why-title">Talent is everywhere. Opportunity is not.</h2>
       <p class="serif-lead">A child finds confidence through ballroom. Another finds strategy at a chessboard. Another lifts their marks with STEM support.</p>
       <p><a class="link" href="about.html">Why Thandiwe began</a></p>
     </div>
@@ -122,21 +121,17 @@ nav: home
 </section>
 
 <section class="band band--cream" aria-labelledby="kitchen-title">
-  <div class="container">
-    <div class="section-head section-head--split">
-      <div>
-        <p class="kicker k-care">Thandiwe Community Kitchen</p>
-        <h2 id="kitchen-title">A meal, a moment, <em class="em-accent">a reason to hope.</em></h2>
-      </div>
-      <div class="stack-lg">
-        <p>The kitchen is being set up to serve daily meals to vulnerable families. These are its targets.</p>
-        <a class="btn btn--primary" href="donate.html?to=kitchen">Feed a family</a>
-      </div>
+  <div class="container kitchen">
+    <div class="kitchen__text">
+      <p class="kicker k-care">Thandiwe Community Kitchen</p>
+      <h2 id="kitchen-title">A meal, a moment, a reason to hope</h2>
+      <p>The kitchen is being set up to serve daily meals to vulnerable families. These are its targets.</p>
+      <div class="actions"><a class="btn btn--primary" href="donate.html?to=kitchen">Feed a family</a></div>
     </div>
-    <dl class="numbers">
-      <div><svg class="icon" aria-hidden="true"><use href="#i-bowl"/></svg><dt>meals a day, target</dt><dd data-count="500">500</dd></div>
-      <div><svg class="icon" aria-hidden="true"><use href="#i-week"/></svg><dt>meals a week, target</dt><dd data-count="3500">3,500</dd></div>
-      <div><svg class="icon" aria-hidden="true"><use href="#i-month"/></svg><dt>meals a month, target</dt><dd data-count="18000">18,000</dd></div>
+    <dl class="numbers numbers--kitchen">
+      <div class="numbers__lead"><dt>meals a day, target</dt><dd data-count="500">500</dd></div>
+      <div><dt>meals a week, target</dt><dd data-count="3500">3,500</dd></div>
+      <div><dt>meals a month, target</dt><dd data-count="18000">18,000</dd></div>
     </dl>
   </div>
 </section>
@@ -149,7 +144,7 @@ nav: home
     </figure>
     <div class="feature__body stack-lg">
       <p class="kicker k-ink">Discover</p>
-      <h2 id="ballroom-title" class="marked"><span class="mark">Ballroom in three</span> <span class="mark">Middelburg schools.</span></h2>
+      <h2 id="ballroom-title" class="marked"><span class="mark">Ballroom in three</span> <span class="mark">Middelburg schools</span></h2>
       <p>We teach learners at Nonyaniso Primary, St Boniface Primary and Ekuphumleni Senior Secondary to dance, and to carry themselves with confidence.</p>
       <dl class="facts">
         <div><dt>The competition</dt><dd>The first Annual Thandiwe Ballroom Dancing Competition</dd></div>
@@ -163,10 +158,10 @@ nav: home
 </section>
 
 <section class="section--l" aria-labelledby="year-title">
-  <div class="container">
-    <div class="section-head">
+  <div class="container year">
+    <div class="year__head">
       <p class="kicker k-think">What’s on</p>
-      <h2 id="year-title">The Thandiwe <em class="em-accent">year.</em></h2>
+      <h2 id="year-title">The Thandiwe year</h2>
       <p>What is happening now, and what comes next.</p>
     </div>
     <ul class="calendar" data-calendar>
@@ -194,35 +189,39 @@ nav: home
   </div>
 </section>
 
-<section class="band band--rise on-dark" aria-label="A participant's story">
-  <div class="container"><p class="kicker k-discover">Rise: youth job readiness</p></div>
-  <div class="container quote quote--disc on-dark">
-    <figure class="disc">
-      <img src="img/youth-700.jpg" srcset="img/youth-700.jpg 700w, img/youth-1200.jpg 1200w" sizes="(min-width: 60rem) 36vw, 80vw" width="700" height="875" alt="A young woman in a black blazer, ready for work" style="object-position: 50% 18%" loading="lazy">
-    </figure>
-    <blockquote>
-      <p>From sitting at home <em>to becoming workplace ready.</em></p>
-      <footer class="stack-sm">
-        <p>“Through Thandiwe’s youth programme I built a CV, practised interviews and found the confidence to apply for work.”</p>
-        <p class="small">A Thandiwe Youth Programme participant, Middelburg</p>
-        <p><a class="link" href="stories.html">More stories</a></p>
-      </footer>
-    </blockquote>
+<section class="band band--rise on-dark rise-story" aria-labelledby="rise-title">
+  <div class="container rise-story__grid">
+    <div class="rise-story__text">
+      <p class="kicker">Rise: youth job readiness</p>
+      <h2 id="rise-title">From sitting at home to becoming workplace ready</h2>
+      <blockquote><p>“Through Thandiwe’s youth programme I built a CV, practised interviews and found the confidence to apply for work.”</p></blockquote>
+      <p class="small">A Thandiwe Youth Programme participant, Middelburg</p>
+      <p><a class="link" href="stories.html">More stories</a></p>
+    </div>
   </div>
+  <figure class="rise-story__photo">
+    <img src="img/youth-700.jpg" srcset="img/youth-700.jpg 700w, img/youth-1200.jpg 1200w" sizes="(min-width: 60rem) 42vw, 100vw" width="700" height="875" alt="A young woman in a black blazer, ready for work" loading="lazy">
+  </figure>
 </section>
 
 <section class="section--l" aria-labelledby="help-title">
   <div class="container">
     <div class="section-head">
       <p class="kicker k-rise">Get involved</p>
-      <h2 id="help-title">Four ways to <em class="em-accent">change a life.</em></h2>
+      <h2 id="help-title">Four ways to change a life</h2>
       <p>Each one opens a door for a young person in Middelburg.</p>
     </div>
-    <ul class="tiles">
-      <li class="tile tile--care"><svg class="icon" aria-hidden="true"><use href="#i-gift"/></svg><h3>Donate</h3><p>Fund one programme, or all of them.</p><a href="donate.html">Give now</a></li>
-      <li class="tile tile--learn"><svg class="icon" aria-hidden="true"><use href="#i-hand"/></svg><h3>Volunteer</h3><p>Coach, tutor, mentor or cook.</p><a href="get-involved.html#volunteer">Apply to volunteer</a></li>
-      <li class="tile tile--think"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg><h3>Partner</h3><p>Schools, business, funders and clinics.</p><a href="get-involved.html#partner">Partner with us</a></li>
-      <li class="tile tile--discover"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg><h3>Give goods</h3><p>Uniforms, food, instruments and books.</p><a href="get-involved.html#give">Arrange a donation</a></li>
-    </ul>
+    <div class="ways-home">
+      <div class="ways-home__lead on-dark">
+        <h3>Donate</h3>
+        <p>Fund one programme, or all of them.</p>
+        <a class="btn btn--light" href="donate.html">Give now</a>
+      </div>
+      <ul class="ways-home__list">
+        <li class="ways-home__item ways-home__item--learn"><h3>Volunteer</h3><p>Coach, tutor, mentor or cook.</p><a class="link" href="get-involved.html#volunteer">Apply to volunteer</a></li>
+        <li class="ways-home__item ways-home__item--think"><h3>Partner</h3><p>Schools, business, funders and clinics.</p><a class="link" href="get-involved.html#partner">Partner with us</a></li>
+        <li class="ways-home__item ways-home__item--discover"><h3>Give goods</h3><p>Uniforms, food, instruments and books.</p><a class="link" href="get-involved.html#give">Arrange a donation</a></li>
+      </ul>
+    </div>
   </div>
 </section>
