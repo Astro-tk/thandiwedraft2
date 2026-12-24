@@ -1083,3 +1083,16 @@ html.menu-open { overflow: hidden; }
 .ways-home__list { display: grid; grid-auto-rows: 1fr; }
 @media (max-width: 60rem) { .ways-home__lead { min-height: 240px; } .ways-home__list { grid-auto-rows: auto; } }
 .ways-home__item .link { display: inline-flex; align-items: center; min-height: 44px; justify-self: start; }
+
+/* registration details on About */
+.registered { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap-columns); align-items: start; }
+.registered__head { grid-column: 1 / span 4; }
+.registered .facts { grid-column: 5 / span 8; }
+.registered .facts > div { align-items: center; }
+.registered .facts dd { overflow-wrap: anywhere; font-variant-numeric: lining-nums tabular-nums; }
+.site-footer__base a { color: inherit; text-underline-offset: 0.2em; }
+@media (max-width: 60rem) {
+  .registered__head, .registered .facts { grid-column: 1 / -1; }
+  .registered .facts .link, .site-footer__base a { display: inline-flex; align-items: center; min-height: 44px; }
+}
+.site-footer__base p { max-width: none; }
